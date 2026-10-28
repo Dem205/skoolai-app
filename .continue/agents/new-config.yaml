@@ -1,0 +1,14 @@
+models:
+  - title: Gemini 2.5 Flash
+    provider: gemini
+    model: gemini-2.5-flash
+    apiKey: AIzaSyBGcSm2iwmSGW0kDooQVUM1aEUe9eXQxAY
+
+tabAutocompleteModel:
+  title: Gemini 2.5 Flash
+  provider: gemini
+  model: gemini-2.5-flash
+  apiKey: AIzaSyBGcSm2iwmSGW0kDooQVUM1aEUe9eXQxAY
+
+tabAutocompleteOptions:
+  debounceDelay: 500
